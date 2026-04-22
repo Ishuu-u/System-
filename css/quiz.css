@@ -1,0 +1,25 @@
+body {
+    font-family: cursive;
+    text-align: center;
+    background: #eef2f3;
+    padding: 50px;
+}
+
+#quiz, #result {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
